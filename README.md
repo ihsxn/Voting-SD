@@ -4,9 +4,11 @@ Aplikasi voting sederhana untuk di kelas, misalnya memilih ketua kelas atau tuju
 
 Guru membuka aplikasi di laptop, lalu murid maju satu per satu untuk memilih dengan mouse. Hasil voting tetap rahasia sampai semua murid selesai memilih, lalu dibuka bersama-sama.
 
+**🌐 Buka aplikasinya: https://ihsxn.github.io/Voting-SD/**
+
 ## Cara pakai
 
-1. Buka `index.html` di Chrome atau Edge (klik dua kali file-nya).
+1. Buka link di atas, atau buka `index.html` di Chrome/Edge (klik dua kali file-nya).
 2. Isi judul voting, daftar pilihan (2–12, bisa pakai emoji), dan jumlah murid.
 3. Klik **Mulai voting**. Murid maju bergantian, klik pilihannya, lalu konfirmasi.
 4. Setelah semua memilih, klik **Buka hasilnya!** untuk melihat pemenang.
