@@ -184,7 +184,7 @@ dialog[open] {
     <form class="panel" id="setup-form" novalidate>
       <label class="field">
         <span>Judul voting</span>
-        <input id="f-title" required pattern=".*\S.*" maxlength="80" placeholder="contoh: Pilih Ketua Kelas 5A" data-error="title-err">
+        <input id="f-title" required pattern=".*\S.*" maxlength="80" placeholder="contoh: Pilih Ketua Kelas atau Tujuan Outing Class" data-error="title-err">
         <p class="err" id="title-err">Judul voting belum diisi.</p>
       </label>
 
@@ -336,7 +336,7 @@ function renumber() {
     emo.placeholder = EMOJI[i % EMOJI.length];
     emo.setAttribute('aria-label', `Emoji pilihan ${i + 1}`);
     nm.setAttribute('aria-label', `Nama pilihan ${i + 1}`);
-    nm.placeholder = i === 0 ? 'contoh: Budi / Kebun Binatang' : `Pilihan ${i + 1}`;
+    nm.placeholder = i === 0 ? 'contoh: Deni / Kolam Renang' : `Pilihan ${i + 1}`;
     del.setAttribute('aria-label', `Hapus pilihan ${i + 1}`);
     del.disabled = rows.length <= 2;
   });
