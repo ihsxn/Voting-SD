@@ -93,11 +93,10 @@ progress { appearance: none; width: 180px; height: 16px; border: 2px solid var(-
 progress::-webkit-progress-bar { background: #f1ece2; }
 progress::-webkit-progress-value { background: var(--mint); }
 progress::-moz-progress-bar { background: var(--mint); }
-.grid {
-  display: grid; gap: 1.6rem; justify-content: center; margin: 1.5rem auto 4rem;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 290px));
-}
+/* Flex, not grid: a short last row (e.g. 5 = 4 + 1) stays centered instead of hanging left. */
+.grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.6rem; margin: 1.5rem auto 4rem; }
 .opt {
+  flex: 1 1 min(100%, 210px); max-width: 270px;
   font: inherit; font-weight: 600; font-size: clamp(1.3rem, 2.3vw, 1.8rem); color: var(--ink);
   background: var(--c); border: 3px solid var(--ink); border-radius: 28px; box-shadow: 0 8px 0 var(--ink);
   min-height: 200px; padding: 1.2rem; display: grid; place-items: center; align-content: center; gap: .6rem;
